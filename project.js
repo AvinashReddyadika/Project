@@ -1,0 +1,98 @@
+gsap.from(".navbar>.logo",{
+    x:-30,
+    duration:2,
+    delay:1,
+    opacity:0,
+    stagger:1,
+    scrollTrigger:".navbar>.logo"
+})
+gsap.from(".navbar>nav *",{
+    x:100,
+    y:50,
+    duration:3,
+    delay:2,
+    opacity:0,
+    stagger:1,
+    scrollTrigger:".navbar>nav *"
+})
+gsap.from(".hero>.animate-up",{
+    y:-100,
+    duration:3,
+    delay:1,
+    opacity:0,
+    stagger:0.5,
+    scrollTrigger:".hero>.animate-up"
+})
+gsap.from(".hero>.animate-up-delay",{
+    x:-200,
+    duration:3,
+    delay:2,
+    opacity:0,
+    stagger:0.5,
+    scrollTrigger:".hero>.animate-up-delay"
+})
+gsap.from(".about-section>.about-row>.about-image",{
+    x:-50,
+    duration:3,
+    delay:1,
+    opacity:0,
+    stagger:0.5,
+    scrollTrigger:".about-section>.about-row>.about-image"
+})
+gsap.from(".about-section>.about-row>.about-content",{
+    x:50,
+    duration:3,
+    delay:2,
+    opacity:0,
+    stagger:0.5,
+    scrollTrigger:".about-section>.about-row>.about-content"
+})
+gsap.from(".services-section>.section-title",{
+    y:-100,
+    duration:2,
+    delay:1,
+    opacity:0,
+    stagger:0.5,
+    scrollTrigger:".services-section>.section-title"
+})
+gsap.from(".services-section>.services-grid>*",{
+    x:50,
+    y:-50,
+    duration:2,
+    delay:2,
+    opacity:0,
+    stagger:0.5,
+    scrollTrigger:".services-section>.services-grid>*"
+})
+gsap.from(".testimonials>h2",{
+    y:-100,
+    duration:2,
+    delay:1,
+    opacity:0,
+    stagger:0.5,
+    scrollTrigger:".testimonials>h2"
+})
+gsap.from(".testimonials>.testimonial-grid",{
+    y:-50,
+    duration:3,
+    delay:2,
+    opacity:0,
+    stagger:0.5,
+    scrollTrigger:".testimonials>.testimonial-grid"
+})
+gsap.from(".contact-section>.contact-container>.contact-form",{
+    x:-30,
+    duration:3,
+    delay:1,
+    opacity:0,
+    stagger:1,
+    scrollTrigger:".contact-section>.contact-container>.contact-form"
+})
+gsap.from(".contact-section>.contact-container>.contact-details",{
+    x:30,
+    duration:3,
+    delay:1,
+    opacity:0,
+    stagger:1,
+    scrollTrigger:".contact-section>.contact-container>.contact-details"
+})
